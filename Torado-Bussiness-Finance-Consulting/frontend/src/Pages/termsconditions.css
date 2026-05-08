@@ -1,0 +1,277 @@
+.termsconditions-hero {
+  position: relative;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: linear-gradient(90deg, #d2dadd 0%, #eadfdc 52%, #e9d8e7 100%);
+}
+
+.termsconditions-hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.termsconditions-hero-images {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.termsconditions-hero-image {
+  position: absolute;
+  right: 8%;
+  width: min(16vw, 180px);
+  opacity: 0.28;
+  object-fit: contain;
+}
+
+.termsconditions-hero-image--ltr {
+  top: 14%;
+  animation: moveLeftToRight 18s ease-in-out infinite alternate;
+}
+
+.termsconditions-hero-image--rtl {
+  top: 44%;
+  width: min(14vw, 150px);
+  opacity: 0.2;
+  animation: moveRightToLeft 18s ease-in-out infinite alternate;
+}
+
+.termsconditions-hero-content h1 {
+  margin: 0;
+  color: #1b1464;
+  font-size: clamp(42px, 5vw, 58px);
+  line-height: 1.1;
+  font-weight: 700;
+}
+
+.termsconditions-hero-breadcrumb {
+  margin-top: 18px;
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-size: clamp(28px, 1.8vw, 36px);
+  line-height: 1;
+}
+
+.termsconditions-hero-breadcrumb a {
+  color: #ff6a3d;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.termsconditions-hero-breadcrumb a:hover {
+  opacity: 0.75;
+}
+
+.termsconditions-hero-breadcrumb span {
+  color: #1b1464;
+}
+
+.termsconditions-hero-bubbles {
+  position: absolute;
+  right: 22%;
+  top: 26%;
+  width: 180px;
+  height: 150px;
+  pointer-events: none;
+}
+
+.bubble {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.34);
+  box-shadow: 0 2px 10px rgba(255, 255, 255, 0.16) inset;
+}
+
+.bubble-lg {
+  width: 86px;
+  height: 86px;
+  right: 0;
+  top: 0;
+  animation: bubbleSwing 3s ease-in-out infinite alternate;
+}
+
+.bubble-md {
+  width: 58px;
+  height: 58px;
+  right: 62px;
+  top: 56px;
+  animation: bubbleSwing 3s ease-in-out infinite alternate;
+}
+
+.bubble-sm {
+  width: 25px;
+  height: 25px;
+  right: 108px;
+  top: 111px;
+  animation: bubbleSwing 3s ease-in-out infinite alternate;
+}
+
+@keyframes moveLeftToRight {
+  from {
+    transform: translateX(-20px);
+  }
+  to {
+    transform: translateX(20px);
+  }
+}
+
+@keyframes moveRightToLeft {
+  from {
+    transform: translateX(20px);
+  }
+  to {
+    transform: translateX(-20px);
+  }
+}
+
+@keyframes bubbleSwing {
+  from {
+    transform: translateX(-12px);
+  }
+  to {
+    transform: translateX(12px);
+  }
+}
+
+
+/* Base Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f5f6fa;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #5a6175;
+}
+
+/* Page Layout */
+.page-wrapper {
+  position: relative;
+  min-height: 100vh;
+  padding: 80px 0;
+}
+
+/* Main Content Container */
+.content-container {
+  width: 850px;
+  margin-left: 120px;
+}
+
+/* Section Styling */
+section {
+  margin-bottom: 60px;
+}
+
+section h2 {
+  font-size: 34px;
+  font-weight: 700;
+  color: #0d1b52;
+  margin-bottom: 24px;
+  letter-spacing: 0.3px;
+}
+
+section p {
+  font-size: 15.5px;
+  line-height: 1.9;
+  margin-bottom: 18px;
+  color: #6c7285;
+}
+
+/* =============================
+   Global Reset
+============================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =============================
+   Body Styling
+============================= */
+body {
+  background-color: #f5f6fa;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #5a6175;
+}
+
+/* =============================
+   Page Layout
+============================= */
+.page-wrapper {
+  position: relative;
+  min-height: 100vh;
+  padding: 100px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+/* =============================
+   Content Container (Centered)
+============================= */
+.content-container {
+  width: 100%;
+  max-width: 850px;
+}
+
+/* =============================
+   Section Styling
+============================= */
+section {
+  margin-bottom: 70px;
+}
+
+section h2 {
+  font-size: 34px;
+  font-weight: 700;
+  color: #0d1b52;
+  margin-bottom: 26px;
+  letter-spacing: 0.3px;
+}
+
+section p {
+  font-size: 15.5px;
+  line-height: 1.9;
+  margin-bottom: 18px;
+  color: #6c7285;
+}
+
+/* =============================
+   Floating Right Buttons
+============================= */
+.floating-buttons {
+  position: fixed;
+  right: 40px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.floating-buttons button {
+  width: 110px;
+  padding: 14px 0;
+  background: #ffffff;
+  border: 1px solid #e3e6f0;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #2c2f45;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+  transition: all 0.25s ease;
+}
+
+.floating-buttons button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+}

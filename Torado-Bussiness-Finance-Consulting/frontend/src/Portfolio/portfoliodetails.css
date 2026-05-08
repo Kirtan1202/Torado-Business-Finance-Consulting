@@ -1,0 +1,264 @@
+.portfoliodetails-content-section {
+  background: #f2f2f2;
+  padding: 44px 24px 60px;
+  position: relative;
+}
+
+.portfoliodetails-container {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.portfoliodetails-top-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 450px;
+  gap: 30px;
+  align-items: start;
+}
+
+.portfoliodetails-top-image-wrap {
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.portfoliodetails-top-image {
+  width: 100%;
+  height: 470px;
+  display: block;
+  object-fit: cover;
+}
+
+.portfoliodetails-info-card {
+  background: #ececec;
+  padding: 28px 30px 26px;
+  color: #191b6a;
+}
+
+.portfoliodetails-info-card h3 {
+  margin: 0;
+  font-size: 36px;
+  line-height: 1.2;
+  color: #191b6a;
+  font-weight: 700;
+}
+
+.portfoliodetails-info-list {
+  margin-top: 16px;
+  padding-top: 18px;
+  border-top: 1px solid #d9d9d9;
+}
+
+.portfoliodetails-info-item {
+  display: grid;
+  grid-template-columns: 108px 1fr;
+  align-items: baseline;
+  margin-bottom: 10px;
+}
+
+.portfoliodetails-info-item span {
+  font-size: 17px;
+  line-height: 1.4;
+  color: #191b6a;
+  font-weight: 500;
+}
+
+.portfoliodetails-info-item strong {
+  font-size: 17px;
+  line-height: 1.4;
+  color: #4c4f84;
+  font-weight: 500;
+}
+
+.portfoliodetails-share {
+  margin-top: 12px;
+}
+
+.portfoliodetails-share h4 {
+  margin: 0 0 12px;
+  font-size: 35px;
+  line-height: 1.2;
+  color: #191b6a;
+  font-weight: 700;
+}
+
+.portfoliodetails-share-icons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.portfoliodetails-share-icons a {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #ff6c2e;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.portfoliodetails-title {
+  margin: 26px 0 12px;
+  font-size: 52px;
+  line-height: 1.2;
+  color: #191b6a;
+  font-weight: 700;
+}
+
+.portfoliodetails-subtitle {
+  margin: 28px 0 16px;
+  font-size: 45px;
+  line-height: 1.2;
+  color: #191b6a;
+  font-weight: 700;
+}
+
+.portfoliodetails-text {
+  margin: 0 0 18px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #4d4f83;
+  font-weight: 400;
+}
+
+.portfoliodetails-image-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 26px;
+  margin-bottom: 24px;
+}
+
+.portfoliodetails-image-row img {
+  width: 100%;
+  height: 370px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+.portfoliodetails-floating-tools {
+  position: fixed;
+  right: 18px;
+  top: 57%;
+  transform: translateY(-50%);
+  z-index: 6;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.portfoliodetails-floating-tool {
+  min-width: 82px;
+  height: 78px;
+  padding: 0 12px;
+  border-radius: 12px;
+  border: 1px solid #e7e7e7;
+  background: #f6f6f6;
+  color: #191b6a;
+  font-size: 24px;
+  line-height: 1;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 1399px) {
+  .portfoliodetails-top-row {
+    grid-template-columns: minmax(0, 1fr) 390px;
+    gap: 24px;
+  }
+
+  .portfoliodetails-top-image {
+    height: 420px;
+  }
+
+  .portfoliodetails-info-card {
+    padding: 24px 22px;
+  }
+
+  .portfoliodetails-info-card h3,
+  .portfoliodetails-share h4 {
+    font-size: 28px;
+  }
+
+  .portfoliodetails-info-item span,
+  .portfoliodetails-info-item strong {
+    font-size: 15px;
+  }
+
+  .portfoliodetails-title {
+    font-size: 44px;
+  }
+
+  .portfoliodetails-subtitle {
+    font-size: 36px;
+  }
+
+  .portfoliodetails-text {
+    font-size: 15px;
+  }
+
+  .portfoliodetails-floating-tool {
+    min-width: 70px;
+    height: 66px;
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 991px) {
+  .portfoliodetails-content-section {
+    padding: 36px 16px 48px;
+  }
+
+  .portfoliodetails-top-row {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .portfoliodetails-top-image {
+    height: 380px;
+  }
+
+  .portfoliodetails-title {
+    font-size: 34px;
+    margin-top: 24px;
+  }
+
+  .portfoliodetails-subtitle {
+    font-size: 30px;
+    margin-top: 24px;
+  }
+
+  .portfoliodetails-text {
+    font-size: 15px;
+    line-height: 1.65;
+    margin-bottom: 20px;
+  }
+
+  .portfoliodetails-info-item {
+    grid-template-columns: 100px 1fr;
+  }
+
+  .portfoliodetails-info-item span,
+  .portfoliodetails-info-item strong {
+    font-size: 15px;
+  }
+
+  .portfoliodetails-image-row {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .portfoliodetails-image-row img {
+    height: 280px;
+  }
+
+  .portfoliodetails-floating-tools {
+    display: none;
+  }
+}

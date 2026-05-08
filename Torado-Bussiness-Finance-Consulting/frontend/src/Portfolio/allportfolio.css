@@ -1,0 +1,260 @@
+.allportfolio-hero {
+  position: relative;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background: linear-gradient(90deg, #d2dadd 0%, #eadfdc 52%, #e9d8e7 100%);
+}
+
+.allportfolio-hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.allportfolio-hero-images {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.allportfolio-hero-image {
+  position: absolute;
+  right: 8%;
+  width: min(16vw, 180px);
+  opacity: 0.28;
+  object-fit: contain;
+}
+
+.allportfolio-hero-image--ltr {
+  top: 14%;
+  animation: moveLeftToRight 18s ease-in-out infinite alternate;
+}
+
+.allportfolio-hero-image--rtl {
+  top: 44%;
+  width: min(14vw, 150px);
+  opacity: 0.2;
+  animation: moveRightToLeft 18s ease-in-out infinite alternate;
+}
+
+.allportfolio-hero-content h1 {
+  margin: 0;
+  color: #1b1464;
+  font-size: clamp(42px, 5vw, 58px);
+  line-height: 1.1;
+  font-weight: 700;
+}
+
+.allportfolio-hero-breadcrumb {
+  margin-top: 18px;
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-size: clamp(28px, 1.8vw, 36px);
+  line-height: 1;
+}
+
+.allportfolio-hero-breadcrumb a {
+  color: #ff6a3d;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.allportfolio-hero-breadcrumb a:hover {
+  opacity: 0.75;
+}
+
+.allportfolio-hero-breadcrumb span {
+  color: #1b1464;
+}
+
+.allportfolio-hero-bubbles {
+  position: absolute;
+  right: 22%;
+  top: 26%;
+  width: 180px;
+  height: 150px;
+  pointer-events: none;
+}
+
+.bubble {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.34);
+  box-shadow: 0 2px 10px rgba(255, 255, 255, 0.16) inset;
+}
+
+.bubble-lg {
+  width: 86px;
+  height: 86px;
+  right: 0;
+  top: 0;
+  animation: bubbleSwing 3s ease-in-out infinite alternate;
+}
+
+.bubble-md {
+  width: 58px;
+  height: 58px;
+  right: 62px;
+  top: 56px;
+  animation: bubbleSwing 3s ease-in-out infinite alternate;
+}
+
+.bubble-sm {
+  width: 25px;
+  height: 25px;
+  right: 108px;
+  top: 111px;
+  animation: bubbleSwing 3s ease-in-out infinite alternate;
+}
+
+@keyframes moveLeftToRight {
+  from {
+    transform: translateX(-20px);
+  }
+  to {
+    transform: translateX(20px);
+  }
+}
+
+@keyframes moveRightToLeft {
+  from {
+    transform: translateX(20px);
+  }
+  to {
+    transform: translateX(-20px);
+  }
+}
+
+@keyframes bubbleSwing {
+  from {
+    transform: translateX(-12px);
+  }
+  to {
+    transform: translateX(12px);
+  }
+}
+
+.allportfolio-grid-section {
+  background: #f3f3f3;
+  padding: 42px 20px 64px;
+}
+
+.allportfolio-grid-wrap {
+  max-width: 1240px;
+  margin: 0 auto;
+}
+
+.allportfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 34px 32px;
+}
+
+.allportfolio-card {
+  text-align: center;
+}
+
+.allportfolio-card-media {
+  position: relative;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.allportfolio-card-image {
+  display: block;
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+}
+
+.allportfolio-card h3 {
+  margin: 24px 0 0;
+  color: #171a68;
+  font-size: clamp(28px, 1.25vw, 36px);
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.allportfolio-pagination {
+  margin-top: 56px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+}
+
+.allportfolio-page-btn {
+  width: 66px;
+  height: 66px;
+  border-radius: 50%;
+  border: none;
+  background: #ececf2;
+  color: #171a68;
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.allportfolio-arrow {
+  font-size: 42px;
+  font-weight: 300;
+}
+
+.allportfolio-page-btn--active {
+  background: #ff6a22;
+  color: #ffffff;
+}
+
+@media (max-width: 1199px) {
+  .allportfolio-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .allportfolio-card h3 {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 767px) {
+  .allportfolio-grid-section {
+    padding: 30px 16px 44px;
+  }
+
+  .allportfolio-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .allportfolio-card-image {
+    height: 360px;
+  }
+
+  .allportfolio-card h3 {
+    margin-top: 16px;
+    font-size: 28px;
+  }
+
+  .allportfolio-pagination {
+    margin-top: 36px;
+    gap: 10px;
+  }
+
+  .allportfolio-page-btn {
+    width: 52px;
+    height: 52px;
+    font-size: 20px;
+  }
+
+  .allportfolio-arrow {
+    font-size: 30px;
+  }
+}
